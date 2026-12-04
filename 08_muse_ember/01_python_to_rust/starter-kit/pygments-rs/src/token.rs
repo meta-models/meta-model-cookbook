@@ -1,3 +1,9 @@
+// Copyright (c) Meta Platforms, Inc. and affiliates.
+// All rights reserved.
+//
+// This source code is licensed under the license found in the
+// LICENSE file in the root directory of this source tree.
+
 //! Token types. The stored value is the dotted path after `Token`, so the
 //! empty path is `Token` itself, matching Python's `repr` for token types.
 

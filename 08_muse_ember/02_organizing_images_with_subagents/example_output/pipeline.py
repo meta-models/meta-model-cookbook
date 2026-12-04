@@ -1,4 +1,10 @@
 #!/usr/bin/env python3
+# Copyright (c) Meta Platforms, Inc. and affiliates.
+# All rights reserved.
+#
+# This source code is licensed under the license found in the
+# LICENSE file in the root directory of this source tree.
+
 """Caption, rename and sort Photos/Inbox photos into albums.
 
 Usage: python3 pipeline.py --shard 0 --num-shards 16

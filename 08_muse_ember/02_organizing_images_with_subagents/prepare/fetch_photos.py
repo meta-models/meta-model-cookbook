@@ -1,4 +1,10 @@
 #!/usr/bin/env python3
+# Copyright (c) Meta Platforms, Inc. and affiliates.
+# All rights reserved.
+#
+# This source code is licensed under the license found in the
+# LICENSE file in the root directory of this source tree.
+
 """Download the recipe's photos (Open Images V7, CC BY 2.0) and put them in workspace/Photos/Inbox.
 
   python3 prepare/fetch_photos.py               # all 10,000 photos (~770 MB), a few minutes

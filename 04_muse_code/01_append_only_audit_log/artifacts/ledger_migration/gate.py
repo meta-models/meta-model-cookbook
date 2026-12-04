@@ -1,4 +1,10 @@
 #!/usr/bin/env python3
+# Copyright (c) Meta Platforms, Inc. and affiliates.
+# All rights reserved.
+#
+# This source code is licensed under the license found in the
+# LICENSE file in the root directory of this source tree.
+
 """Zorptic migration gate. Usage: python3 gate.py <rec_id>
 
 Prints the UNLOCK KEY for <rec_id>. rec_1 is unlocked by the seed key in

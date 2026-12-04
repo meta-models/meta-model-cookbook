@@ -1,3 +1,9 @@
+# Copyright (c) Meta Platforms, Inc. and affiliates.
+# All rights reserved.
+#
+# This source code is licensed under the license found in the
+# LICENSE file in the root directory of this source tree.
+
 """Locate the pinned `pygments/` clone from the main checkout or a git worktree.
 
 The clone lives in the main checkout and is git-ignored, so a linked

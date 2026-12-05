@@ -1,3 +1,9 @@
+# Copyright (c) Meta Platforms, Inc. and affiliates.
+# All rights reserved.
+#
+# This source code is licensed under the license found in the
+# LICENSE file in the root directory of this source tree.
+
 """consult_remote_model: Muse Spark behind Hermes' human-approval gate.
 
 The handler asks Hermes' own approval gate, the one that guards dangerous shell

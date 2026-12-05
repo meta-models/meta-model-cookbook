@@ -1,3 +1,9 @@
+# Copyright (c) Meta Platforms, Inc. and affiliates.
+# All rights reserved.
+#
+# This source code is licensed under the license found in the
+# LICENSE file in the root directory of this source tree.
+
 """Bug 4 — incorrect API response parsing: the field is nested under "current"."""
 
 from agent_loop_target.weather import parse_condition, parse_current_temperature

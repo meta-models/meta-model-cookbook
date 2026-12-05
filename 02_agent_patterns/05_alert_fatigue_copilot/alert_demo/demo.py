@@ -1,4 +1,10 @@
 #!/usr/bin/env python3
+# Copyright (c) Meta Platforms, Inc. and affiliates.
+# All rights reserved.
+#
+# This source code is licensed under the license found in the
+# LICENSE file in the root directory of this source tree.
+
 """
 Muse Spark Alert Fatigue Copilot demo — Meta Model API via the OpenAI SDK.
 Reads a synthetic alert feed, probes patterns, chats, and self-assesses.

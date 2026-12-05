@@ -1,4 +1,10 @@
 #!/usr/bin/env bash
+# Copyright (c) Meta Platforms, Inc. and affiliates.
+# All rights reserved.
+#
+# This source code is licensed under the license found in the
+# LICENSE file in the root directory of this source tree.
+
 # One-shot runner: set up a self-contained venv, sanity-check Docker, then let
 # Muse Spark fix the bug inside a disposable sandbox. Grading is a separate step
 # (see grade.py) because it rebuilds the image and runs the full regression set.

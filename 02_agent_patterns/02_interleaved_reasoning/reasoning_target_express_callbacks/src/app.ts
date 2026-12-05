@@ -1,3 +1,9 @@
+// Copyright (c) Meta Platforms, Inc. and affiliates.
+// All rights reserved.
+//
+// This source code is licensed under the license found in the
+// LICENSE file in the root directory of this source tree.
+
 import express, { Express } from "express";
 import { usersRouter } from "./routes/users";
 import { ordersRouter } from "./routes/orders";

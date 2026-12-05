@@ -1,3 +1,9 @@
+// Copyright (c) Meta Platforms, Inc. and affiliates.
+// All rights reserved.
+//
+// This source code is licensed under the license found in the
+// LICENSE file in the root directory of this source tree.
+
 import type { ErrorRequestHandler } from "express";
 
 // Maps repository/validation errors to HTTP status codes. "not found" errors

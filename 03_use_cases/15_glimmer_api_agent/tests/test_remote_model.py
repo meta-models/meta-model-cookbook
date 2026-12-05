@@ -1,3 +1,9 @@
+# Copyright (c) Meta Platforms, Inc. and affiliates.
+# All rights reserved.
+#
+# This source code is licensed under the license found in the
+# LICENSE file in the root directory of this source tree.
+
 """Tests for the remote-model plugin: the approval gate call and the handler.
 
 No network and no Hermes install needed; a stand-in replaces Hermes' approval

@@ -1,3 +1,9 @@
+# Copyright (c) Meta Platforms, Inc. and affiliates.
+# All rights reserved.
+#
+# This source code is licensed under the license found in the
+# LICENSE file in the root directory of this source tree.
+
 """Muse Spark backend, POST {base}/responses.
 
 The model's output items are echoed back verbatim each turn; tool results are

@@ -130,6 +130,9 @@ the test, sees `5 passed`, and stops.
 
 The same run reads as one block per turn:
 
+The transcript and diff below predate the copyright header in `pagination.py`.
+The six-line header shifts line 21 to line 27 and the diff hunk start from line 18 to line 24.
+
 ```
 [Turn 1] THINK: I'll start by reading the pagination test file to understand the expected API behavior and failure mode.
          ACT:   read(tests/test_pagination.py)

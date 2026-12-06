@@ -1,3 +1,9 @@
+// Copyright (c) Meta Platforms, Inc. and affiliates.
+// All rights reserved.
+//
+// This source code is licensed under the license found in the
+// LICENSE file in the root directory of this source tree.
+
 //! Engine tests with small hand-written test lexers (no ported lexers).
 
 use pygments_rs::engine::{preprocess, CompiledLexer};

@@ -1,4 +1,10 @@
 #!/usr/bin/env python3
+# Copyright (c) Meta Platforms, Inc. and affiliates.
+# All rights reserved.
+#
+# This source code is licensed under the license found in the
+# LICENSE file in the root directory of this source tree.
+
 """Download the held-out files listed in heldout.json into <dest>/<alias>/ and check each SHA-256.
 
 These are real source files from public repos at pinned commits. Download and score them

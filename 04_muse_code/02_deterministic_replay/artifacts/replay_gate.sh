@@ -1,4 +1,10 @@
 #!/usr/bin/env bash
+# Copyright (c) Meta Platforms, Inc. and affiliates.
+# All rights reserved.
+#
+# This source code is licensed under the license found in the
+# LICENSE file in the root directory of this source tree.
+
 # replay_gate.sh: merge-blocking golden-trace replay gate.
 #
 # Replays every committed golden trace with `muse trace inspect` and fails when

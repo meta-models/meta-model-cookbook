@@ -1,3 +1,9 @@
+# Copyright (c) Meta Platforms, Inc. and affiliates.
+# All rights reserved.
+#
+# This source code is licensed under the license found in the
+# LICENSE file in the root directory of this source tree.
+
 """Screen capture, downscaled to logical points.
 
 A pixel (x, y) in the returned image equals a CGEvent global coordinate (x, y),

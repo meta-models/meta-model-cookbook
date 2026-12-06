@@ -1,4 +1,10 @@
 #!/usr/bin/env python3
+# Copyright (c) Meta Platforms, Inc. and affiliates.
+# All rights reserved.
+#
+# This source code is licensed under the license found in the
+# LICENSE file in the root directory of this source tree.
+
 """Local MCP bridge from an MCP client (such as OpenCode) to a Cua Docker sandbox.
 
 Cua's built-in `cua serve-mcp` resolves cloud sandboxes only. This bridge talks

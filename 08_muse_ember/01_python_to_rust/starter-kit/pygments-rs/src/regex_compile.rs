@@ -1,3 +1,9 @@
+// Copyright (c) Meta Platforms, Inc. and affiliates.
+// All rights reserved.
+//
+// This source code is licensed under the license found in the
+// LICENSE file in the root directory of this source tree.
+
 //! Compiling Python `re` patterns (as used in Pygments lexer definitions) to
 //! `fancy-regex`, which provides lookaround and backreferences on top of the
 //! `regex` crate. Matching is anchored at the current position, giving

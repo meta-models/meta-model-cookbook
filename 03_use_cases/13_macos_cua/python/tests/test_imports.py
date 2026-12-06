@@ -1,3 +1,9 @@
+# Copyright (c) Meta Platforms, Inc. and affiliates.
+# All rights reserved.
+#
+# This source code is licensed under the license found in the
+# LICENSE file in the root directory of this source tree.
+
 def test_pure_modules_import_without_pyobjc():
     import metacua.args  # noqa: F401
     import metacua.config  # noqa: F401

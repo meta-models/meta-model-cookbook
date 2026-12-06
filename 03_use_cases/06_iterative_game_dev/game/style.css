@@ -1,3 +1,11 @@
+/*
+ * Copyright (c) Meta Platforms, Inc. and affiliates.
+ * All rights reserved.
+ *
+ * This source code is licensed under the license found in the
+ * LICENSE file in the root directory of this source tree.
+ */
+
 html,body{margin:0;height:100%;background:#000;color:#fff;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;overflow:hidden}
 #c{display:block;width:100vw;height:100vh}
 #hud{position:fixed;left:16px;top:16px;z-index:10;background:#0008;padding:10px 14px;border-radius:10px;backdrop-filter:blur(6px);font-size:14px;min-width:150px}

@@ -1,3 +1,9 @@
+// Copyright (c) Meta Platforms, Inc. and affiliates.
+// All rights reserved.
+//
+// This source code is licensed under the license found in the
+// LICENSE file in the root directory of this source tree.
+
 import { describe, it, expect } from "vitest";
 import { RoundRobinBalancer, LeastConnectionsBalancer, WeightedBalancer, ConsistentHashBalancer } from "../src/balancer/index.js";
 import type { BackendNode } from "../src/pool.js";

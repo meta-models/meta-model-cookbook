@@ -1,3 +1,9 @@
+# Copyright (c) Meta Platforms, Inc. and affiliates.
+# All rights reserved.
+#
+# This source code is licensed under the license found in the
+# LICENSE file in the root directory of this source tree.
+
 """Research-to-slides pipeline: topic -> web search -> outline -> model-designed HTML.
 
 Uses the Model API's built-in web search tool to research a topic, then

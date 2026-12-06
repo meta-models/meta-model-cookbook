@@ -1,3 +1,9 @@
+// Copyright (c) Meta Platforms, Inc. and affiliates.
+// All rights reserved.
+//
+// This source code is licensed under the license found in the
+// LICENSE file in the root directory of this source tree.
+
 //! Static lexer definitions, transcribed as data from Python `RegexLexer`
 //! subclasses. A ported lexer is one `LexerDef` static: name, aliases, flags
 //! and a `states` table of rules.

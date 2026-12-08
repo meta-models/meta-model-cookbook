@@ -134,8 +134,12 @@ full of food).
 - **A batch comes back with the wrong number of photos.** The pipeline in our run matched replies to photos by file
   name, so one missing entry never shifted the others. If your run's pipeline stops on such a batch, ask the main
   agent to match by file name or to request a JSON schema with exactly 8 items.
-- **429 responses.** The pipelines written in our runs retried on errors. If your key has a low rate limit, ask for
-  fewer subagents in the prompt.
+- **429 responses.** Until 11:59pm Pacific Time on December 15, 2026, while Muse Ember 1.1 is free, `muse-ember-1.1`
+  is limited to 150 requests per minute and 3,000,000 tokens per minute for each team
+  ([rate limits](https://dev.meta.ai/docs/pricing-rate-limits#rate-limits)). Our 10,000-photo run peaked at about
+  340 requests per minute, so expect 429s until then. The pipelines written in our runs retried on errors. To stay
+  under the limit, add "keep the pipeline under 150 requests per minute in total" to the prompt. With every request
+  paced to 150 per minute, our run of all 10,000 photos took about 11 minutes.
 - **Results look different from ours.** They will: the main agent chooses the albums and the file layout each run.
   `check.py` tells you whether every photo was filed.
 

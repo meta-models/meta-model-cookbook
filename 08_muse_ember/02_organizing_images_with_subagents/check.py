@@ -9,7 +9,7 @@
 
   python3 check.py
 
-Muse Wonder chooses the album names and the file layout itself, so this reads the folders rather than a
+The main agent chooses the album names and the file layout itself, so this reads the folders rather than a
 fixed index format: every subfolder of workspace/Photos (except Inbox and folders starting with "_" or ".")
 counts as an album.
 """

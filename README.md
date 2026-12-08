@@ -152,12 +152,13 @@ Turn segmentation masks and video tracks into finished applications.
 
 ### [8. Muse Ember](08_muse_ember/)
 
-Pair Muse Ember with a larger model that plans, and let Muse Ember run the high-volume work: parallel subagents and batch jobs.
+Pair Muse Ember with a larger model that plans, or let Muse Ember 1.1 plan and coordinate the job itself, and let Muse Ember run the high-volume work: parallel subagents and batch jobs.
 
 | # | Recipe | What it does |
 |---|--------|--------------|
-| 01 | [Port Python to Rust with Muse Wonder and Muse Ember](08_muse_ember/01_python_to_rust/) | Muse Wonder plans and checks the work; Muse Ember workers port 16 Pygments lexers from Python to Rust in parallel. |
-| 02 | [Organizing images with subagents](08_muse_ember/02_organizing_images_with_subagents/) | One prompt in Muse Code: Muse Wonder writes the photo pipeline, and 16 Muse Ember subagents run it to caption, rename and sort a 10,000-photo camera roll. |
+| 01 | [Port Python to Rust with Muse Ember](08_muse_ember/01_python_to_rust/) | One Muse Ember 1.1 agent builds its own Rust lexing engine, checker and benchmark from scratch, then ports 16 Pygments lexers to Rust and scores 62 held-out files. |
+| 02 | [Organizing images with subagents](08_muse_ember/02_organizing_images_with_subagents/) | One prompt in Muse Code: Muse Ember writes the photo pipeline and coordinates 16 Muse Ember subagents that caption, rename and sort a 10,000-photo camera roll. |
+| 03 | [Find the one photo](08_muse_ember/03_find_the_one_photo/) | Muse Ember 1.1 describes all 10,000 photos once, then answers questions about the whole library from one prompt that holds every description. |
 
 ## License
 

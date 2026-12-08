@@ -1,114 +1,114 @@
 [
  {
-  "command_id": "shard-00",
-  "role": "ember-worker",
+  "command_id": "spawn-shard-00-v1",
+  "role": "caption shard 0 worker",
   "subagent_type": "ember-worker",
   "task_name": "shard-00",
-  "objective": "Run exactly this command in the workspace workspace and wait for it to finish: python3 pipeline.py --shard 0 --num-shards 16 . Do not edit any files. Do not run any other shard. Report the final output lines (photos processed and DONE or any BATCH FAILED lines)."
+  "objective": "In the workspace run exactly: python3 pipeline.py --shard 0 --num-shards 16  (env MODEL_API_BASE/MODEL_API_KEY/EMBER_MODEL already set; script sends 8 photos/request at 512px, minimal reasoning, writes only results/shard-00.jsonl, resumable). Do NOT run --organize, do not edit pipeline.py, do not move/delete photos. Report when DONE line prints and how many photos captioned this run; if it fails report exact tail of output."
  },
  {
-  "command_id": "shard-01",
-  "role": "ember-worker",
+  "command_id": "spawn-shard-01-v1",
+  "role": "caption shard 1 worker",
   "subagent_type": "ember-worker",
   "task_name": "shard-01",
-  "objective": "Run exactly this command in the workspace workspace and wait for it to finish: python3 pipeline.py --shard 1 --num-shards 16 . Do not edit any files. Do not run any other shard. Report the final output lines (photos processed and DONE or any BATCH FAILED lines)."
+  "objective": "In the workspace run exactly: python3 pipeline.py --shard 1 --num-shards 16  (env MODEL_API_BASE/MODEL_API_KEY/EMBER_MODEL already set; script sends 8 photos/request at 512px, minimal reasoning, writes only results/shard-01.jsonl, resumable). Do NOT run --organize, do not edit pipeline.py, do not move/delete photos. Report when DONE line prints and how many photos captioned this run; if it fails report exact tail of output."
  },
  {
-  "command_id": "shard-02",
-  "role": "ember-worker",
+  "command_id": "spawn-shard-02-v1",
+  "role": "caption shard 2 worker",
   "subagent_type": "ember-worker",
   "task_name": "shard-02",
-  "objective": "Run exactly this command in the workspace workspace and wait for it to finish: python3 pipeline.py --shard 2 --num-shards 16 . Do not edit any files. Do not run any other shard. Report the final output lines (photos processed and DONE or any BATCH FAILED lines)."
+  "objective": "In the workspace run exactly: python3 pipeline.py --shard 2 --num-shards 16  (env MODEL_API_BASE/MODEL_API_KEY/EMBER_MODEL already set; script sends 8 photos/request at 512px, minimal reasoning, writes only results/shard-02.jsonl, resumable). Do NOT run --organize, do not edit pipeline.py, do not move/delete photos. Report when DONE line prints and how many photos captioned this run; if it fails report exact tail of output."
  },
  {
-  "command_id": "shard-03",
-  "role": "ember-worker",
+  "command_id": "spawn-shard-03-v1",
+  "role": "caption shard 3 worker",
   "subagent_type": "ember-worker",
   "task_name": "shard-03",
-  "objective": "Run exactly this command in the workspace workspace and wait for it to finish: python3 pipeline.py --shard 3 --num-shards 16 . Do not edit any files. Do not run any other shard. Report the final output lines (photos processed and DONE or any BATCH FAILED lines)."
+  "objective": "In the workspace run exactly: python3 pipeline.py --shard 3 --num-shards 16  (env MODEL_API_BASE/MODEL_API_KEY/EMBER_MODEL already set; script sends 8 photos/request at 512px, minimal reasoning, writes only results/shard-03.jsonl, resumable). Do NOT run --organize, do not edit pipeline.py, do not move/delete photos. Report when DONE line prints and how many photos captioned this run; if it fails report exact tail of output."
  },
  {
-  "command_id": "shard-04",
-  "role": "ember-worker",
+  "command_id": "spawn-shard-04-v1",
+  "role": "caption shard 4 worker",
   "subagent_type": "ember-worker",
   "task_name": "shard-04",
-  "objective": "Run exactly this command in the workspace workspace and wait for it to finish: python3 pipeline.py --shard 4 --num-shards 16 . Do not edit any files. Do not run any other shard. Report the final output lines (photos processed and DONE or any BATCH FAILED lines)."
+  "objective": "In the workspace run exactly: python3 pipeline.py --shard 4 --num-shards 16  (env MODEL_API_BASE/MODEL_API_KEY/EMBER_MODEL already set; script sends 8 photos/request at 512px, minimal reasoning, writes only results/shard-04.jsonl, resumable). Do NOT run --organize, do not edit pipeline.py, do not move/delete photos. Report when DONE line prints and how many photos captioned this run; if it fails report exact tail of output."
  },
  {
-  "command_id": "shard-05",
-  "role": "ember-worker",
+  "command_id": "spawn-shard-05-v1",
+  "role": "caption shard 5 worker",
   "subagent_type": "ember-worker",
   "task_name": "shard-05",
-  "objective": "Run exactly this command in the workspace workspace and wait for it to finish: python3 pipeline.py --shard 5 --num-shards 16 . Do not edit any files. Do not run any other shard. Report the final output lines (photos processed and DONE or any BATCH FAILED lines)."
+  "objective": "In the workspace run exactly: python3 pipeline.py --shard 5 --num-shards 16  (env MODEL_API_BASE/MODEL_API_KEY/EMBER_MODEL already set; script sends 8 photos/request at 512px, minimal reasoning, writes only results/shard-05.jsonl, resumable). Do NOT run --organize, do not edit pipeline.py, do not move/delete photos. Report when DONE line prints and how many photos captioned this run; if it fails report exact tail of output."
  },
  {
-  "command_id": "shard-06",
-  "role": "ember-worker",
+  "command_id": "spawn-shard-06-v1",
+  "role": "caption shard 6 worker",
   "subagent_type": "ember-worker",
   "task_name": "shard-06",
-  "objective": "Run exactly this command in the workspace workspace and wait for it to finish: python3 pipeline.py --shard 6 --num-shards 16 . Do not edit any files. Do not run any other shard. Report the final output lines (photos processed and DONE or any BATCH FAILED lines)."
+  "objective": "In the workspace run exactly: python3 pipeline.py --shard 6 --num-shards 16  (env MODEL_API_BASE/MODEL_API_KEY/EMBER_MODEL already set; script sends 8 photos/request at 512px, minimal reasoning, writes only results/shard-06.jsonl, resumable). Do NOT run --organize, do not edit pipeline.py, do not move/delete photos. Report when DONE line prints and how many photos captioned this run; if it fails report exact tail of output."
  },
  {
-  "command_id": "shard-07",
-  "role": "ember-worker",
+  "command_id": "spawn-shard-07-v1",
+  "role": "caption shard 7 worker",
   "subagent_type": "ember-worker",
   "task_name": "shard-07",
-  "objective": "Run exactly this command in the workspace workspace and wait for it to finish: python3 pipeline.py --shard 7 --num-shards 16 . Do not edit any files. Do not run any other shard. Report the final output lines (photos processed and DONE or any BATCH FAILED lines)."
+  "objective": "In the workspace run exactly: python3 pipeline.py --shard 7 --num-shards 16  (env MODEL_API_BASE/MODEL_API_KEY/EMBER_MODEL already set; script sends 8 photos/request at 512px, minimal reasoning, writes only results/shard-07.jsonl, resumable). Do NOT run --organize, do not edit pipeline.py, do not move/delete photos. Report when DONE line prints and how many photos captioned this run; if it fails report exact tail of output."
  },
  {
-  "command_id": "shard-08",
-  "role": "ember-worker",
+  "command_id": "spawn-shard-08-v1",
+  "role": "caption shard 8 worker",
   "subagent_type": "ember-worker",
   "task_name": "shard-08",
-  "objective": "Run exactly this command in the workspace workspace and wait for it to finish: python3 pipeline.py --shard 8 --num-shards 16 . Do not edit any files. Do not run any other shard. Report the final output lines (photos processed and DONE or any BATCH FAILED lines)."
+  "objective": "In the workspace run exactly: python3 pipeline.py --shard 8 --num-shards 16  (env MODEL_API_BASE/MODEL_API_KEY/EMBER_MODEL already set; script sends 8 photos/request at 512px, minimal reasoning, writes only results/shard-08.jsonl, resumable). Do NOT run --organize, do not edit pipeline.py, do not move/delete photos. Report when DONE line prints and how many photos captioned this run; if it fails report exact tail of output."
  },
  {
-  "command_id": "shard-09",
-  "role": "ember-worker",
+  "command_id": "spawn-shard-09-v1",
+  "role": "caption shard 9 worker",
   "subagent_type": "ember-worker",
   "task_name": "shard-09",
-  "objective": "Run exactly this command in the workspace workspace and wait for it to finish: python3 pipeline.py --shard 9 --num-shards 16 . Do not edit any files. Do not run any other shard. Report the final output lines (photos processed and DONE or any BATCH FAILED lines)."
+  "objective": "In the workspace run exactly: python3 pipeline.py --shard 9 --num-shards 16  (env MODEL_API_BASE/MODEL_API_KEY/EMBER_MODEL already set; script sends 8 photos/request at 512px, minimal reasoning, writes only results/shard-09.jsonl, resumable). Do NOT run --organize, do not edit pipeline.py, do not move/delete photos. Report when DONE line prints and how many photos captioned this run; if it fails report exact tail of output."
  },
  {
-  "command_id": "shard-10",
-  "role": "ember-worker",
+  "command_id": "spawn-shard-10-v1",
+  "role": "caption shard 10 worker",
   "subagent_type": "ember-worker",
   "task_name": "shard-10",
-  "objective": "Run exactly this command in the workspace workspace and wait for it to finish: python3 pipeline.py --shard 10 --num-shards 16 . Do not edit any files. Do not run any other shard. Report the final output lines (photos processed and DONE or any BATCH FAILED lines)."
+  "objective": "In the workspace run exactly: python3 pipeline.py --shard 10 --num-shards 16  (env MODEL_API_BASE/MODEL_API_KEY/EMBER_MODEL already set; script sends 8 photos/request at 512px, minimal reasoning, writes only results/shard-10.jsonl, resumable). Do NOT run --organize, do not edit pipeline.py, do not move/delete photos. Report when DONE line prints and how many photos captioned this run; if it fails report exact tail of output."
  },
  {
-  "command_id": "shard-11",
-  "role": "ember-worker",
+  "command_id": "spawn-shard-11-v1",
+  "role": "caption shard 11 worker",
   "subagent_type": "ember-worker",
   "task_name": "shard-11",
-  "objective": "Run exactly this command in the workspace workspace and wait for it to finish: python3 pipeline.py --shard 11 --num-shards 16 . Do not edit any files. Do not run any other shard. Report the final output lines (photos processed and DONE or any BATCH FAILED lines)."
+  "objective": "In the workspace run exactly: python3 pipeline.py --shard 11 --num-shards 16  (env MODEL_API_BASE/MODEL_API_KEY/EMBER_MODEL already set; script sends 8 photos/request at 512px, minimal reasoning, writes only results/shard-11.jsonl, resumable). Do NOT run --organize, do not edit pipeline.py, do not move/delete photos. Report when DONE line prints and how many photos captioned this run; if it fails report exact tail of output."
  },
  {
-  "command_id": "shard-12",
-  "role": "ember-worker",
+  "command_id": "spawn-shard-12-v1",
+  "role": "caption shard 12 worker",
   "subagent_type": "ember-worker",
   "task_name": "shard-12",
-  "objective": "Run exactly this command in the workspace workspace and wait for it to finish: python3 pipeline.py --shard 12 --num-shards 16 . Do not edit any files. Do not run any other shard. Report the final output lines (photos processed and DONE or any BATCH FAILED lines)."
+  "objective": "In the workspace run exactly: python3 pipeline.py --shard 12 --num-shards 16  (env MODEL_API_BASE/MODEL_API_KEY/EMBER_MODEL already set; script sends 8 photos/request at 512px, minimal reasoning, writes only results/shard-12.jsonl, resumable). Do NOT run --organize, do not edit pipeline.py, do not move/delete photos. Report when DONE line prints and how many photos captioned this run; if it fails report exact tail of output."
  },
  {
-  "command_id": "shard-13",
-  "role": "ember-worker",
+  "command_id": "spawn-shard-13-v1",
+  "role": "caption shard 13 worker",
   "subagent_type": "ember-worker",
   "task_name": "shard-13",
-  "objective": "Run exactly this command in the workspace workspace and wait for it to finish: python3 pipeline.py --shard 13 --num-shards 16 . Do not edit any files. Do not run any other shard. Report the final output lines (photos processed and DONE or any BATCH FAILED lines)."
+  "objective": "In the workspace run exactly: python3 pipeline.py --shard 13 --num-shards 16  (env MODEL_API_BASE/MODEL_API_KEY/EMBER_MODEL already set; script sends 8 photos/request at 512px, minimal reasoning, writes only results/shard-13.jsonl, resumable). Do NOT run --organize, do not edit pipeline.py, do not move/delete photos. Report when DONE line prints and how many photos captioned this run; if it fails report exact tail of output."
  },
  {
-  "command_id": "shard-14",
-  "role": "ember-worker",
+  "command_id": "spawn-shard-14-v1",
+  "role": "caption shard 14 worker",
   "subagent_type": "ember-worker",
   "task_name": "shard-14",
-  "objective": "Run exactly this command in the workspace workspace and wait for it to finish: python3 pipeline.py --shard 14 --num-shards 16 . Do not edit any files. Do not run any other shard. Report the final output lines (photos processed and DONE or any BATCH FAILED lines)."
+  "objective": "In the workspace run exactly: python3 pipeline.py --shard 14 --num-shards 16  (env MODEL_API_BASE/MODEL_API_KEY/EMBER_MODEL already set; script sends 8 photos/request at 512px, minimal reasoning, writes only results/shard-14.jsonl, resumable). Do NOT run --organize, do not edit pipeline.py, do not move/delete photos. Report when DONE line prints and how many photos captioned this run; if it fails report exact tail of output."
  },
  {
-  "command_id": "shard-15",
-  "role": "ember-worker",
+  "command_id": "spawn-shard-15-v1",
+  "role": "caption shard 15 worker",
   "subagent_type": "ember-worker",
   "task_name": "shard-15",
-  "objective": "Run exactly this command in the workspace workspace and wait for it to finish: python3 pipeline.py --shard 15 --num-shards 16 . Do not edit any files. Do not run any other shard. Report the final output lines (photos processed and DONE or any BATCH FAILED lines)."
+  "objective": "In the workspace run exactly: python3 pipeline.py --shard 15 --num-shards 16  (env MODEL_API_BASE/MODEL_API_KEY/EMBER_MODEL already set; script sends 8 photos/request at 512px, minimal reasoning, writes only results/shard-15.jsonl, resumable). Do NOT run --organize, do not edit pipeline.py, do not move/delete photos. Report when DONE line prints and how many photos captioned this run; if it fails report exact tail of output."
  }
 ]

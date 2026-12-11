@@ -24,6 +24,15 @@ A lexer splits source code into typed tokens such as keywords, names, strings an
 
 To run the earlier multi-agent version (Muse Wonder planning + 41 Muse Ember workers starting from the prebuilt `starter-kit/`), see [Running the earlier multi-agent setup](#running-the-earlier-multi-agent-setup) below.
 
+## Try It In Five Minutes
+
+Want a quick hands-on test before running the full 16-lexer migration? [`quickstart/`](quickstart/) extracts one self-contained lexer from this recipe — Pygments 2.21.0's Go lexer ([`go.py`](quickstart/go.py), 91 lines, single state, zero lookaround/backreference regexes) — with a standalone verifier ([`verify.py`](quickstart/verify.py)) covering Pygments' three upstream Go test cases (`3199.go`, `generics.go`, `unicode.go`). No starter kit or Pygments clone is required.
+
+- **In a coding agent (Muse Code, OpenCode, or another agent harness):** copy [`quickstart/`](quickstart/), install `pygments==2.21.0`, open the folder with `muse-ember-1.1`, and paste [`quickstart/PROMPT.md`](quickstart/PROMPT.md). The agent writes a standalone `src/main.rs` (using only `regex = "1"`), builds the release binary, and checks exact token-for-token parity with `python3 verify.py --bench`.
+- **In a chat playground:** copy [`quickstart/playground-copy-paste.md`](quickstart/playground-copy-paste.md) (which combines [`quickstart/PROMPT-playground.md`](quickstart/PROMPT-playground.md) and [`quickstart/go.py`](quickstart/go.py)) and paste it into a playground running Muse Ember 1.1. The playground generates a single `src/main.rs` code block without executing it; to verify the output, save `src/main.rs` into a local copy of `quickstart/` and run `cargo build --release && python3 verify.py --bench`, or run `PROMPT.md` through a coding agent.
+
+See [`quickstart/README.md`](quickstart/README.md) for setup details and [`quickstart/LICENSE-PYGMENTS`](quickstart/LICENSE-PYGMENTS) for Pygments' BSD-2-Clause license.
+
 ## How The Run Progresses
 
 | Prompt | What Muse Ember 1.1 builds | Gate |

@@ -54,9 +54,8 @@ Optional settings: `EMBER_MODEL` (default `muse-ember-1.1`, the model that write
 (default `https://api.meta.ai/v1`) and, for `ask.py`, `--effort` (default `low`), `--index`, and `--workers` for
 `build_index.py`.
 
-**Rate limit.** During the free week, `muse-ember-1.1` is limited to 150 RPM and 3,000,000 TPM. `build_index.py`
-defaults to 12 workers, which keeps it under 150 RPM, so describing 10,000 photos takes about 9–10 minutes. Lower
-`--workers` if you still see 429s.
+**Rate limit.** `build_index.py` defaults to 12 workers, and describing 10,000 photos takes about 9–10 minutes. If you
+see 429s, you've reached a [rate limit](https://dev.meta.ai/docs/pricing-rate-limits#rate-limits): lower `--workers`.
 
 **Long-context billing.** `muse-ember-1.0` bills any request with more than 200K input tokens (cached input included)
 at its long-context rates. The `--model muse-ember-1.0` comparison above therefore costs more per request than
@@ -69,7 +68,7 @@ both models three times with `ask.py` (low reasoning effort, fresh prompt each t
 
 | Index | |
 |---|---|
-| Photos described | 10,000 of 10,000, 37–68 words each (median 48), in about 7 minutes with 16 workers (about 179 RPM, above the 150 RPM limit; the shipped default is 12) |
+| Photos described | 10,000 of 10,000, 37–68 words each (median 48), in about 7 minutes with 16 workers (about 179 RPM; the shipped default is 12) |
 | Requests | 1,252 (1,250 batches of 8, plus 2 batches retried after a reply failed to parse) |
 | Tokens | 2.70M input and 2.73M output (1.94M of it reasoning): about 270 in and 273 out per photo |
 | Index size in one prompt | about 675K tokens |
@@ -103,8 +102,8 @@ from the reference run. The scripts don't use them.
   ask again if it doesn't match.
 - **400 on `ask.py`.** The index plus the answer must fit in the model's context window. A 10,000-photo index at
   40–50 words per photo is about 675K tokens; longer descriptions grow it quickly (50–70 words came to about 900K).
-- **429 responses.** `muse-ember-1.1` is limited to 150 RPM during the free week. `build_index.py` defaults to 12 workers
-  to stay under it. If you still get 429s, or your key has a lower limit, run it with a smaller `--workers`.
+- **429 responses.** You've reached a [rate limit](https://dev.meta.ai/docs/pricing-rate-limits#rate-limits). Run
+  `build_index.py` with a smaller `--workers` (the default is 12).
 
 ## Files
 

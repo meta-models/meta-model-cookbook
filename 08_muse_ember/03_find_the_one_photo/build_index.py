@@ -10,11 +10,11 @@
   python3 build_index.py                 # all photos fetched by the photo recipe (10,000 at most)
   python3 build_index.py --limit 200     # a quick first run
 
-Sends 8 photos per request at 512 px with minimal reasoning effort, 12 requests at a time (under the 150 RPM limit of
-muse-ember-1.1 in its free week), and asks for JSON so each description is matched to its photo by id. Every finished
-batch is appended to index.partial.jsonl as it completes. If a batch fails, the run stops, pending batches are
-cancelled, and running ones are saved; run it again to resume from the partial file. Stops with an error if any photo
-is still missing a description after three attempts. When every photo is described, writes index.txt next to this file.
+Sends 8 photos per request at 512 px with minimal reasoning effort, 12 requests at a time, and asks for JSON so each
+description is matched to its photo by id. Every finished batch is appended to index.partial.jsonl as it completes. If a
+batch fails, the run stops, pending batches are cancelled, and running ones are saved; run it again to resume from the
+partial file. Stops with an error if any photo is still missing a description after three attempts. When every photo is
+described, writes index.txt next to this file.
 """
 import argparse
 import base64
@@ -37,7 +37,7 @@ ap.add_argument("--limit", type=int, default=0, help="index only the first N pho
 ap.add_argument("--batch", type=int, default=8)
 ap.add_argument("--px", type=int, default=512)
 ap.add_argument("--workers", type=int, default=12,
-                help="requests at a time; 12 stays under muse-ember-1.1's 150 RPM limit (free week)")
+                help="requests at a time; lower it if you get 429s")
 ap.add_argument("--out", default=os.path.join(HERE, "index.txt"))
 a = ap.parse_args()
 PARTIAL = os.path.join(HERE, "index.partial.jsonl")

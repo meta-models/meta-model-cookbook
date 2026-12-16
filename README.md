@@ -160,6 +160,18 @@ Pair Muse Ember with a larger model that plans, or let Muse Ember 1.1 plan and c
 | 02 | [Organizing images with subagents](08_muse_ember/02_organizing_images_with_subagents/) | One prompt in Muse Code: Muse Ember writes the photo pipeline and coordinates 16 Muse Ember subagents that caption, rename and sort a 10,000-photo camera roll. |
 | 03 | [Find the one photo](08_muse_ember/03_find_the_one_photo/) | Muse Ember 1.1 describes all 10,000 photos once, then answers questions about the whole library from one prompt that holds every description. |
 
+### [9. Muse Image 2 and Muse Video 2](09_muse_image_video/)
+
+Make stills with Muse Image 2, edit them until the look is right, then animate them with Muse Video 2 from a single image, several references or timed keyframes.
+
+| # | Recipe | What it does |
+|---|--------|--------------|
+| 01 | [Tell a 30-second story with consistent characters](09_muse_image_video/01_multi_shot_story/) | Make a character sheet for each character, then shoot a 30-second story in one video take from the sheets. |
+| 02 | [Animate an explainer, stage by stage](09_muse_image_video/02_stage_by_stage_explainer/) | Draw each stage of a moka pot vs. siphon explainer, then animate them in one 20-second video take. |
+| 03 | [Make a fast product ad from a single image](09_muse_image_video/03_single_image_product_ad/) | Turn one product photo into a product sheet, an opening frame and an end card, then make the 20-second ad in one continuous shot. |
+| 04 | [Edit precisely, one change at a time](09_muse_image_video/04_precise_multi_turn_edit/) | Change one thing per turn and prove what changed with a diff map. |
+| 05 | [Build with Muse Code's image and video tools](09_muse_image_video/05_muse_code_image_tool/) | Give Muse Code one design brief and the video generation skill: it builds a one-page site with four images and a looping hero video. |
+
 ## License
 
 See [LICENSE](LICENSE) for details.

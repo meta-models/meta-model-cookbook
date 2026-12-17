@@ -25,7 +25,7 @@ On a snowy morning, Pip, a felt hedgehog puppet, opens a tiny tea shop and turns
 
 ## The film
 
-VIDEO_ATTACHMENT_URL
+https://github.com/user-attachments/assets/f63c6ffe-e399-43ce-8b0f-e375e3893bac
 
 **[Download the 30-second film (MP4)](assets/pips_tea.mp4?raw=true)**
 

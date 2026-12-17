@@ -27,7 +27,7 @@ On a snowy morning, Pip, a felt hedgehog puppet, opens a tiny tea shop and turns
 
 https://github.com/user-attachments/assets/f63c6ffe-e399-43ce-8b0f-e375e3893bac
 
-**[Download the 30-second film (MP4)](assets/pips_tea.mp4?raw=true)**
+**[Download the 30-second film (MP4)](assets/pips_tea.mp4)**
 
 *Muse Video 2 from the two sheets: 30 s at 1280x720 and 24 fps, with sound. Seconds 22 to 30 come from the 8-second continuation.*
 

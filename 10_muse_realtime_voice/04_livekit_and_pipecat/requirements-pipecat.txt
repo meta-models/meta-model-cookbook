@@ -1,0 +1,3 @@
+# The Pipecat worker uses the OpenAI-compatible client with Meta Model API.
+# Run from this recipe's directory. See README.md for the checkout layout.
+./pipecat-src[meta,openai,webrtc,runner]

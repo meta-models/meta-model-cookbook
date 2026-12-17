@@ -1,0 +1,4 @@
+# Install the core and Meta plugin from the same LiveKit Agents checkout.
+# Run from this recipe's directory. See README.md for the checkout layout.
+./livekit-agents-src/livekit-agents
+./livekit-agents-src/livekit-plugins/livekit-plugins-meta

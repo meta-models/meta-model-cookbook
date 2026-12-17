@@ -1,0 +1,75 @@
+<!doctype html>
+<!--
+  Copyright (c) Meta Platforms, Inc. and affiliates.
+  All rights reserved.
+
+  This source code is licensed under the license found in the
+  LICENSE file in the root directory of this source tree.
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Voice assistant with vision · Muse Realtime Voice</title>
+  <style>
+    :root { --bg: #f6f7f9; --card: #fff; --line: #dfe3e8; --ink: #1c2024; --muted: #66707a;
+            --you: #e7f0ff; --model: #fff; --note: #f2f7ec; --tool: #fdf5e6; --err: #b3261e; --accent: #0866ff; }
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    body { margin: 0; font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: var(--bg); }
+    header { display: flex; align-items: center; gap: 10px; padding: 12px 18px; background: var(--card);
+             border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+    header h1 { font-size: 17px; margin: 0 12px 0 0; }
+    #status { color: var(--muted); margin-left: auto; }
+    button { font: inherit; padding: 6px 12px; border-radius: 8px; border: 1px solid var(--line); background: var(--card); cursor: pointer; }
+    button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    button:disabled { opacity: 0.5; cursor: default; }
+    main { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 16px; padding: 16px 18px; height: calc(100vh - 62px); }
+    @media (max-width: 860px) { main { grid-template-columns: 1fr; height: auto; } }
+    .panel { background: var(--card); border: 1px solid var(--line); border-radius: 12px; display: flex; flex-direction: column; min-height: 0; }
+    #chat { flex: 1; overflow-y: auto; padding: 14px; display: flex; flex-direction: column; gap: 8px; min-height: 300px; }
+    .b { max-width: 88%; padding: 8px 11px; border-radius: 10px; border: 1px solid var(--line); white-space: pre-wrap; }
+    .b .who { font-size: 12px; color: var(--muted); margin-bottom: 2px; }
+    .b.you { align-self: flex-end; background: var(--you); }
+    .b.model { background: var(--model); }
+    .b.note { background: var(--note); font-size: 13px; }
+    .b.tool { background: var(--tool); font-size: 13px; }
+    .b.tool .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .b.tool img { display: block; max-width: 160px; margin-top: 6px; border-radius: 6px; }
+    .b.sys { align-self: center; border: none; color: var(--muted); font-size: 13px; padding: 2px; }
+    .b.err { border-color: var(--err); color: var(--err); }
+    aside { gap: 10px; padding: 12px; }
+    #camera-box { position: relative; aspect-ratio: 4 / 3; background: #111; border-radius: 8px; overflow: hidden; }
+    #camera-box video { width: 100%; height: 100%; object-fit: cover; }
+    #camera-off { position: absolute; inset: 0; display: grid; place-items: center; color: #aaa; font-size: 14px; }
+    #camera-log { flex: 1; overflow-y: auto; font-size: 13px; display: flex; flex-direction: column; gap: 6px; min-height: 120px; }
+    #camera-log div { padding: 6px 8px; border: 1px solid var(--line); border-radius: 8px; }
+    #camera-log .time { color: var(--muted); font-size: 12px; }
+    .hint { color: var(--muted); font-size: 13px; margin: 0; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Voice assistant with vision</h1>
+    <button id="start-notes" class="primary" title="Muse Ember describes the camera continuously; changes go to the voice model as developer notes">Start with camera notes</button>
+    <button id="start-look" title="The voice model delegates questions about the camera to a look_at_camera tool">Start with the look tool</button>
+    <button id="stop" disabled>Stop</button>
+    <span id="status">Not connected</span>
+  </header>
+  <main>
+    <section class="panel">
+      <div id="chat"></div>
+    </section>
+    <aside class="panel">
+      <div id="camera-box">
+        <video id="preview" autoplay muted playsinline hidden></video>
+        <div id="camera-off">Camera is off</div>
+      </div>
+      <button id="camera" disabled>Turn camera on</button>
+      <p class="hint" id="camera-hint">Start a conversation, then turn the camera on.</p>
+      <div id="camera-log"></div>
+    </aside>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

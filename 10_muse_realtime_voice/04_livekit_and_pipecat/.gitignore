@@ -1,0 +1,5 @@
+# What the install steps create if you run them here
+.venv-livekit/
+.venv-pipecat/
+livekit-agents-src/
+pipecat-src/

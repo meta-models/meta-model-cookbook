@@ -69,9 +69,11 @@ Look at each image and the video before you use them, and regenerate any where a
 
 *The copies here are downscaled to 1400x933.*
 
-[![The hero video: Pip pours tea from a copper kettle while Wren watches from the counter. Select to play the clip.](assets/hero_loop.webp)](assets/hero_loop.mp4)
+https://github.com/user-attachments/assets/058d874f-be33-453f-a21b-4d1a0cbd245c
 
-*Muse Video 2, 10 s, one take that loops: 1280x720 at 24 fps, with sound. Select the frame to play [`assets/hero_loop.mp4`](assets/hero_loop.mp4) (a 960x540 copy).*
+**[Download the 10-second hero video (MP4)](assets/hero_loop.mp4)**
+
+*Muse Video 2, 10 s, one take that loops: 1280x720 at 24 fps, with sound. The download is a 960x540 copy.*
 
 ## The video prompt Muse Code wrote
 

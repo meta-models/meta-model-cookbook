@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prompt-injection-defenses"
+version = "0.1.0"
+description = "Four-layer prompt injection defenses for tool-using agents on the Meta Model API"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "openai>=1.90.0",
+    "pydantic>=2.8.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "httpx>=0.27.0",
+    "pytest>=8.0.0",
+    "ruff>=0.8.0",
+]
+
+[project.scripts]
+prompt-injection-eval = "eval_runner:main"
+
+[project.urls]
+Repository = "https://github.com/meta-models/meta-model-cookbook"
+
+[tool.setuptools]
+py-modules = ["tools", "defenses", "agent", "eval_runner"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q --strict-markers"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 88
+extend-exclude = ["build", "dist", "*.egg-info", ".venv"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B", "UP"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"

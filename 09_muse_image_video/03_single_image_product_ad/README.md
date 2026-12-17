@@ -25,7 +25,7 @@ Start with the product photo you already have. Muse Image 2 turns it into a prod
 
 ## The ad
 
-VIDEO_ATTACHMENT_URL
+https://github.com/user-attachments/assets/4b5406c6-d3c9-476d-9d07-74c08686cca3
 
 **[Download the 20-second ad (MP4)](assets/brightwater_ad.mp4?raw=true)**
 

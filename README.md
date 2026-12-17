@@ -172,6 +172,18 @@ Make stills with Muse Image 2, edit them until the look is right, then animate t
 | 04 | [Edit precisely, one change at a time](09_muse_image_video/04_precise_multi_turn_edit/) | Change one thing per turn and prove what changed with a diff map. |
 | 05 | [Build with Muse Code's image and video tools](09_muse_image_video/05_muse_code_image_tool/) | Give Muse Code one design brief and the video generation skill: it builds a one-page site with four images and a looping hero video. |
 
+### [10. Muse Realtime Voice](10_muse_realtime_voice/)
+
+Talk to Muse Realtime Voice over a WebSocket, and let it hand work it can't do in conversation to a Muse model
+that calls your tools, or to your own agent.
+
+| # | Recipe | What it does |
+|---|--------|--------------|
+| 01 | [Voice assistant with vision](10_muse_realtime_voice/01_voice_relay_with_vision/) | Talk to Muse Realtime Voice from a web page through a Python WebSocket relay, and let it see through your camera with Muse Ember. |
+| 02 | [Talk to your coding agent](10_muse_realtime_voice/02_voice_coding_agent/) | Put Muse Realtime Voice in front of Muse Code with client-side delegation, and ask for code changes out loud. |
+| 03 | [Speed-optimized voice computer use on macOS](10_muse_realtime_voice/03_macos_voice_computer_use/) | A native Mac app that hands spoken tasks to an agent working through the accessibility tree, with screenshots only as a fallback. |
+| 04 | [Muse Realtime Voice with LiveKit and Pipecat](10_muse_realtime_voice/04_livekit_and_pipecat/) | Serve browser and mobile apps through LiveKit Agents or Pipecat, in both server-side and client-side delegation. |
+
 ## License
 
 See [LICENSE](LICENSE) for details.

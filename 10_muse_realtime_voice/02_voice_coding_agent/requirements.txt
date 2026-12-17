@@ -1,0 +1,2 @@
+websockets>=13
+sounddevice>=0.4

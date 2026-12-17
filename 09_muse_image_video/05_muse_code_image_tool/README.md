@@ -69,7 +69,7 @@ Look at each image and the video before you use them, and regenerate any where a
 
 *The copies here are downscaled to 1400x933.*
 
-VIDEO_ATTACHMENT_URL
+https://github.com/user-attachments/assets/058d874f-be33-453f-a21b-4d1a0cbd245c
 
 **[Download the 10-second hero video (MP4)](assets/hero_loop.mp4?raw=true)**
 

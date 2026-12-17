@@ -32,7 +32,7 @@ Each stage is a Muse Image 2 image at 1280x720, the clip's 16:9 size. Stages 2 t
 
 ## The clip
 
-VIDEO_ATTACHMENT_URL
+https://github.com/user-attachments/assets/77336465-0161-455f-ac75-be99c65eb915
 
 **[Download the 20-second explainer (MP4)](assets/moka_vs_siphon.mp4?raw=true)**
 

@@ -32,9 +32,11 @@ Each stage is a Muse Image 2 image at 1280x720, the clip's 16:9 size. Stages 2 t
 
 ## The clip
 
-[![The explainer at 15 s: the moka pot's burner lit, the siphon's coffee draining into the lower flask. Select to play the clip.](assets/frame_15s.webp)](assets/moka_vs_siphon.mp4)
+https://github.com/user-attachments/assets/77336465-0161-455f-ac75-be99c65eb915
 
-*Muse Video 2: one 20-second take through the four stages, with the stages as references. The reference run then regenerated the last 5 s as a continuation of the first 15 s and kept it. 1280x720 at 24 fps, with sound. Select the frame to play [`assets/moka_vs_siphon.mp4`](assets/moka_vs_siphon.mp4) (re-encoded for the repo).*
+**[Download the 20-second explainer (MP4)](assets/moka_vs_siphon.mp4)**
+
+*Muse Video 2: one 20-second take through the four stages, with the stages as references. The reference run then regenerated the last 5 s as a continuation of the first 15 s and kept it. 1280x720 at 24 fps, with sound.*
 
 | 0 s · both burners lit | 5 s · coffee leaves the column | 8 s · the siphon brews | 13 s · the siphon's burner is off | 15 s · the siphon drains | 17.5 s · grounds left on the filter | 20 s · both done |
 |---|---|---|---|---|---|---|

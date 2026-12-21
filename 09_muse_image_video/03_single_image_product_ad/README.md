@@ -27,8 +27,6 @@ Start with the product photo you already have. Muse Image 2 turns it into a prod
 
 https://github.com/user-attachments/assets/4b5406c6-d3c9-476d-9d07-74c08686cca3
 
-**[Download the 20-second ad (MP4)](assets/brightwater_ad.mp4)**
-
 *Muse Video 2, 20 s, one continuous take with four references (the photo, the sheet and both keyframes): 1280x720 at 24 fps, with sound.*
 
 | 4 s · the orchard | 8.5 s · out over the pool | 11 s · the can ahead | 13 s · the splash | 19.9 s · the end card |

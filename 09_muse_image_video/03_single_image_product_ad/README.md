@@ -49,7 +49,7 @@ Give your agent the [image generation](https://dev.meta.ai/docs/skills/image-gen
 Read https://dev.meta.ai/docs/skills/image-generation.md, https://dev.meta.ai/docs/skills/muse-video-2-guide.md, https://dev.meta.ai/docs/muse-image.md and https://dev.meta.ai/docs/muse-video.md, and follow the skills. Then use Muse Image 2 and Muse Video 2 to make a 20-second ad for my sparkling water from this product photo, in one continuous, fast-moving shot with no speech: start on the can among yuzu fruit on a sunlit branch, fly low through the orchard and out over a turquoise pool, land on the can at the pool's edge as a big splash erupts, and finish on an end card that reads "BRIGHTWATER" with "Bright by nature." below it. Keep the can exactly as in the photo.
 ```
 
-The ad above came from this brief, with the video generation skill. The code below sends the same requests directly through the API: a product sheet and two keyframes first, then the whole ad in one continuous take, as the video skill recommends for up to about 20 seconds without dialogue.
+The ad above came from this brief, with the video generation skill. The code below sends the same requests directly through the API: a product sheet and two keyframes first, then the whole ad in one continuous take, as the video skill recommends for a single action of up to about 20 seconds without dialogue.
 
 ## Setup
 
